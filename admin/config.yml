@@ -12,6 +12,8 @@ public_folder: uploads
 collections:
   - name: portfolio
     label: Portfolio
+    editor:
+      preview: false        # hide the live preview pane
     files:
       - name: projects
         label: Projects
@@ -22,6 +24,7 @@ collections:
             name: projects
             widget: list
             label_singular: Project
+            collapsed: true   # start with every project minimized
             summary: "{{fields.title}}"
             fields:
               - { label: Title, name: title, widget: string }
