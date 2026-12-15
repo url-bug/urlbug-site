@@ -108,9 +108,17 @@
 
     /* masonry: cards keep their natural height */
     .grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
-      gap: 2rem;
+      display: flex;
+      gap: 1.5rem;
+      align-items: flex-start;
+    }
+
+    .grid-col {
+      flex: 1 1 0;
+      min-width: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 1.5rem;
     }
 
     /* ── Card ── */
@@ -133,16 +141,13 @@
 
     .thumb-wrap {
       position: relative;
-      aspect-ratio: 4/3;
-      padding: 0.75rem;
       overflow: hidden;
       background: #ffffff;
     }
 
     .thumb-wrap img {
       width: 100%;
-      height: 100%;
-      object-fit: contain;
+      height: auto;
       display: block;
       filter: sepia(0.2) saturate(0.8) brightness(0.95);
       transition: filter 0.3s;
@@ -152,8 +157,7 @@
 
     .thumb-wrap video {
       width: 100%;
-      height: 100%;
-      object-fit: contain;
+      height: auto;
       display: block;
       filter: sepia(0.2) saturate(0.8) brightness(0.95);
       transition: filter 0.3s;
@@ -462,8 +466,25 @@
   // ── BUILD GRID ───────────────────────────────────────────────────────────────
   const grid = document.getElementById('grid');
 
+  // max 5 columns on desktop (bigger thumbnails); fewer on narrower windows
+  function colCount() {
+    const w = grid.clientWidth, min = 300, gap = 24, max = 5;
+    return Math.min(max, Math.max(1, Math.floor((w + gap) / (min + gap))));
+  }
+
+  let builtCols = 0;
+
   function buildGrid() {
   grid.innerHTML = '';
+  const n = colCount();
+  builtCols = n;
+  const cols = [];
+  for (let c = 0; c < n; c++) {
+    const col = document.createElement('div');
+    col.className = 'grid-col';
+    grid.appendChild(col);
+    cols.push(col);
+  }
   projects.forEach((proj, i) => {
     const card = document.createElement('div');
     card.className = 'card';
@@ -493,9 +514,13 @@
       });
     }
 
-    grid.appendChild(card);
+    cols[i % n].appendChild(card);
   });
   }
+
+  window.addEventListener('resize', () => {
+    if (projects.length && colCount() !== builtCols) buildGrid();
+  });
 
   fetch('projects.json', { cache: 'no-cache' })
     .then(r => { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
