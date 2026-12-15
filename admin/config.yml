@@ -1,6 +1,6 @@
 backend:
   name: github
-  repo: YOUR-GITHUB-USERNAME/YOUR-REPO-NAME   # e.g. janedoe/portfolio
+  repo: url-bug/urlbug-site   # e.g. janedoe/portfolio
   branch: main                                # change if your default branch differs
   base_url: https://YOUR-WORKER-NAME.YOUR-SUBDOMAIN.workers.dev   # the Cloudflare Worker from the auth proxy step
 
