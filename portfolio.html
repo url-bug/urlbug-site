@@ -108,14 +108,21 @@
 
     /* masonry: cards keep their natural height */
     .grid {
-      column-width: 280px;
-      column-gap: 1.5rem;
+      display: flex;
+      gap: 1.5rem;
+      align-items: flex-start;
+    }
+
+    .grid-col {
+      flex: 1 1 0;
+      min-width: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 1.5rem;
     }
 
     /* ── Card ── */
     .card {
-      break-inside: avoid;
-      margin-bottom: 1.5rem;
       cursor: pointer;
       background: var(--card-bg);
       border: 1px solid var(--purple-dim);
@@ -459,8 +466,24 @@
   // ── BUILD GRID ───────────────────────────────────────────────────────────────
   const grid = document.getElementById('grid');
 
+  function colCount() {
+    const w = grid.clientWidth, min = 280, gap = 24;
+    return Math.max(1, Math.floor((w + gap) / (min + gap)));
+  }
+
+  let builtCols = 0;
+
   function buildGrid() {
   grid.innerHTML = '';
+  const n = colCount();
+  builtCols = n;
+  const cols = [];
+  for (let c = 0; c < n; c++) {
+    const col = document.createElement('div');
+    col.className = 'grid-col';
+    grid.appendChild(col);
+    cols.push(col);
+  }
   projects.forEach((proj, i) => {
     const card = document.createElement('div');
     card.className = 'card';
@@ -490,9 +513,13 @@
       });
     }
 
-    grid.appendChild(card);
+    cols[i % n].appendChild(card);
   });
   }
+
+  window.addEventListener('resize', () => {
+    if (projects.length && colCount() !== builtCols) buildGrid();
+  });
 
   fetch('projects.json', { cache: 'no-cache' })
     .then(r => { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
