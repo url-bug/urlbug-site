@@ -449,136 +449,8 @@
 
 <script>
   // ── PROJECT DATA ─────────────────────────────────────────────────────────────
-  const projects = [
-    {
-      title: "churubyte2.0",
-      body: "just relaxin lowkey",
-      images: [
-        "nograin2.png",
-      ]
-    },
-    {
-      title: "churubyte",
-      body: "kicked out of heaven for internet piracy",
-      images: [
-        "cherubyte.png",
-	"fallenangel.mp4",
-      ]
-    },
-    {
-      title: "bite is also touch",
-      body: "is bite not also a form of touch?",
-      images: [
-        "benicetome2.png",
-        "benicetome.png",
-      ]
-    },
-    {
-      title: "social contagion",
-      body: "handwriting samples from trans people ran through fungal growth simulator",
-      images: [
-        "socialcontagion.jpg",
-        "socialcontagion.mp4",
-        "socialcontagion.png",
-      ]
-    },
-    {
-      title: "DRKMTTR concert posters",
-      body: "title explains enough",
-      images: [
-        "kumo2.png",
-        "kumo1.png",
-        "lsp1.png",
-        "lsp2.png",
-      ]
-    },
-    {
-      title: "weird inside",
-      body: "freak city exclusive",
-      images: [
-        "1.jpg",
-        "2.jpg",
-        "3.jpg",
-        "4.png",
-      ]
-    },
-    {
-      title: "female impersonators",
-      body: "book cover for jennie june's the female impersonators",
-      images: [
-        "mockup2.png",
-        "mockup1.png",
-        "mockup3.png",
-        "jacket.png",
-      ]
-    },
-    {
-      title: "whatever u want",
-      body: "i can be it",
-      images: [
-        "wutever.png",
-      ]
-    },
-    {
-      title: "unused track covers for k/////att",
-      body: "title explains",
-      images: [
-        "urges1.png",
-        "urges2.png",
-      ]
-    },
-    {
-      title: "spare parts",
-      body: "art zine 1",
-      images: [
-        "spareparts1.jpg",
-        "spareparts2.jpg",
-        "spareparts3.jpg",
-      ]
-    },
-    {
-      title: "hearteater",
-      body: "fan music video for six impala's song hearteater",
-      images: [
-        "hearteater.mp4",
-      ]
-    },
-    {
-      title: "charcoal drawings",
-      body: "charcoal is fun",
-      images: [
-        "IMG_5202.jpg",
-	"IMG_5203.jpg",
-	"IMG_5204.jpg",
-      ]
-    },
-    {
-      title: "portrait de transfemme",
-      body: "recreation of portrait de femme by lili elbe, made with transition medical waste",
-      images: [
-        "IMG_5201.jpg",
-      ]
-    },
-    {
-      title: "cowtime",
-      body: "its fricking cow time, guy!",
-      images: [
-        "IMG_5198.jpg",
-	"IMG_5199.jpg",
-	"IMG_5200.jpg",
-      ]
-    },
-    {
-      title: "cod edits",
-      body: "watch full quality on youtube",
-      images: [
-        "fruitjuice.mp4",
-	"fnf.mp4",
-	"vertical-helix.mp4",
-	"hehehe_yup.mp4",
-      ]
-    },
-  ];
+  // Project data lives in projects.json (edited through /admin)
+  let projects = [];
 
   // ── HELPERS ──────────────────────────────────────────────────────────────────
   function isVideo(src) {
@@ -588,6 +460,8 @@
   // ── BUILD GRID ───────────────────────────────────────────────────────────────
   const grid = document.getElementById('grid');
 
+  function buildGrid() {
+  grid.innerHTML = '';
   projects.forEach((proj, i) => {
     const card = document.createElement('div');
     card.className = 'card';
@@ -619,6 +493,15 @@
 
     grid.appendChild(card);
   });
+  }
+
+  fetch('projects.json', { cache: 'no-cache' })
+    .then(r => { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
+    .then(data => { projects = data.projects || []; buildGrid(); })
+    .catch(err => {
+      console.error('Could not load projects.json', err);
+      grid.innerHTML = '<p style="font-size:0.8rem">ERROR: could not load projects.json</p>';
+    });
 
   // DOS date
   const d = new Date();
