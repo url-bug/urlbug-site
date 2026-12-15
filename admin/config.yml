@@ -2,7 +2,7 @@ backend:
   name: github
   repo: url-bug/urlbug-site   # e.g. janedoe/portfolio
   branch: main                                # change if your default branch differs
-  base_url: https://Ysveltia-cms-auth.eveediting.workers.dev   # the Cloudflare Worker from the auth proxy step
+  base_url: www.Ysveltia-cms-auth.eveediting.workers.dev   # the Cloudflare Worker from the auth proxy step
 
 # Where uploaded images/videos are saved in the repo, and how the page refers to them.
 # Existing files in the repo root keep working because their names are stored as-is in projects.json.
