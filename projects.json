@@ -1,6 +1,16 @@
 {
   "projects": [
     {
+      "title": "underscores",
+      "body": "do it",
+      "images": [
+        "/uploads/Untitled-1.png",
+        "/uploads/Untitled-4.png",
+        "/uploads/Untitled-2.png",
+        "/uploads/Untitled-3.png"
+      ]
+    },
+    {
       "title": "churubyte2.0",
       "body": "just relaxin lowkey",
       "images": [
@@ -126,16 +136,6 @@
         "fnf.mp4",
         "vertical-helix.mp4",
         "hehehe_yup.mp4"
-      ]
-    },
-    {
-      "title": "underscores",
-      "body": "do it",
-      "images": [
-        "/uploads/Untitled-1.png",
-        "/uploads/Untitled-4.png",
-        "/uploads/Untitled-2.png",
-        "/uploads/Untitled-3.png"
       ]
     }
   ]
