@@ -106,14 +106,16 @@
 
     .section-label::before { content: 'C:\\PORTFOLIO> '; color: #33cc66; }
 
+    /* masonry: cards keep their natural height */
     .grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
-      gap: 1.5rem;
+      column-width: 280px;
+      column-gap: 1.5rem;
     }
 
     /* ── Card ── */
     .card {
+      break-inside: avoid;
+      margin-bottom: 1.5rem;
       cursor: pointer;
       background: var(--card-bg);
       border: 1px solid var(--purple-dim);
@@ -132,15 +134,13 @@
 
     .thumb-wrap {
       position: relative;
-      aspect-ratio: 4/3;
       overflow: hidden;
       background: #ffffff;
     }
 
     .thumb-wrap img {
       width: 100%;
-      height: 100%;
-      object-fit: cover;
+      height: auto;
       display: block;
       filter: sepia(0.2) saturate(0.8) brightness(0.95);
       transition: filter 0.3s;
@@ -150,8 +150,7 @@
 
     .thumb-wrap video {
       width: 100%;
-      height: 100%;
-      object-fit: cover;
+      height: auto;
       display: block;
       filter: sepia(0.2) saturate(0.8) brightness(0.95);
       transition: filter 0.3s;
