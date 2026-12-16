@@ -38,3 +38,13 @@ collections:
                   label: File
                   name: file
                   widget: file
+              - label: Downloadable file
+                name: download
+                widget: file
+                required: false
+                hint: "Optional. Adds a download button to this project (PDF, ZIP, etc.)."
+              - label: Download button text
+                name: download_label
+                widget: string
+                required: false
+                hint: "Optional. Defaults to DOWNLOAD."
