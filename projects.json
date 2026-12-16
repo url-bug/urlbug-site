@@ -230,6 +230,20 @@
         "/uploads/lol2.png",
         "/uploads/lol3.jpg"
       ]
+    },
+    {
+      "title": "LUCA",
+      "body": "for your place of worship",
+      "images": [
+        "/uploads/LUCA.jpg"
+      ]
+    },
+    {
+      "title": "clk gtr ad",
+      "body": "made when i was like 17 lol",
+      "images": [
+        "/uploads/clkgtrad2.png"
+      ]
     }
   ]
 }
