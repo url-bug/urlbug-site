@@ -576,7 +576,9 @@
   // max 5 columns on desktop (bigger thumbnails); fewer on narrower windows
   function colCount() {
     const w = grid.clientWidth, min = 300, gap = 24, max = 5;
-    if (w < 624) return 2; // mobile / narrow: always 2 columns
+    const vw = Math.min(window.innerWidth || Infinity, document.documentElement.clientWidth || Infinity, screen.width || Infinity);
+    // mobile / narrow: always 2 columns (check viewport, screen and grid width)
+    if (vw <= 700 || w < 624) return 2;
     return Math.min(max, Math.max(1, Math.floor((w + gap) / (min + gap))));
   }
 
