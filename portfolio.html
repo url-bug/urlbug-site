@@ -508,6 +508,10 @@
     }
 
     @media (max-width: 600px) {
+      .grid, .grid-col { gap: 0.75rem; }
+      .card-body { padding: 0.6rem 0.6rem 0.8rem; }
+      .card-body h2 { font-size: 0.8rem; }
+      .card-body p { font-size: 0.68rem; }
       .lb-strip { display: none; }
       .prompt-bar { flex-direction: column; gap: 0.3rem; }
     }
@@ -572,6 +576,7 @@
   // max 5 columns on desktop (bigger thumbnails); fewer on narrower windows
   function colCount() {
     const w = grid.clientWidth, min = 300, gap = 24, max = 5;
+    if (w < 624) return 2; // mobile / narrow: always 2 columns
     return Math.min(max, Math.max(1, Math.floor((w + gap) / (min + gap))));
   }
 
