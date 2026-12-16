@@ -8,14 +8,18 @@
         "/uploads/Untitled-4.png",
         "/uploads/Untitled-2.png",
         "/uploads/Untitled-3.png"
-      ]
+      ],
+      "download": "",
+      "download_label": ""
     },
     {
       "title": "churubyte2.0",
       "body": "just relaxin lowkey",
       "images": [
         "nograin2.png"
-      ]
+      ],
+      "download": "",
+      "download_label": ""
     },
     {
       "title": "churubyte",
@@ -23,7 +27,9 @@
       "images": [
         "cherubyte.png",
         "fallenangel.mp4"
-      ]
+      ],
+      "download": "",
+      "download_label": ""
     },
     {
       "title": "bite is also touch",
@@ -31,7 +37,9 @@
       "images": [
         "benicetome2.png",
         "benicetome.png"
-      ]
+      ],
+      "download": "",
+      "download_label": ""
     },
     {
       "title": "social contagion",
@@ -40,7 +48,9 @@
         "socialcontagion.jpg",
         "socialcontagion.mp4",
         "socialcontagion.png"
-      ]
+      ],
+      "download": "/uploads/social contagion.otf",
+      "download_label": "download otf"
     },
     {
       "title": "DRKMTTR concert posters",
@@ -50,7 +60,9 @@
         "kumo1.png",
         "lsp1.png",
         "lsp2.png"
-      ]
+      ],
+      "download": "",
+      "download_label": ""
     },
     {
       "title": "weird inside",
@@ -64,7 +76,9 @@
         "/uploads/5.jpg",
         "/uploads/6.jpg",
         "/uploads/Abstract.jpeg"
-      ]
+      ],
+      "download": "",
+      "download_label": ""
     },
     {
       "title": "female impersonators",
@@ -74,14 +88,18 @@
         "mockup1.png",
         "mockup3.png",
         "jacket.png"
-      ]
+      ],
+      "download": "",
+      "download_label": ""
     },
     {
       "title": "whatever u want",
       "body": "i can be it",
       "images": [
         "wutever.png"
-      ]
+      ],
+      "download": "",
+      "download_label": ""
     },
     {
       "title": "unused track covers for k/////att",
@@ -89,7 +107,9 @@
       "images": [
         "urges1.png",
         "urges2.png"
-      ]
+      ],
+      "download": "",
+      "download_label": ""
     },
     {
       "title": "spare parts",
@@ -98,14 +118,18 @@
         "spareparts1.jpg",
         "spareparts2.jpg",
         "spareparts3.jpg"
-      ]
+      ],
+      "download": "/uploads/Spare Parts_compressed-2.pdf",
+      "download_label": "download pdf"
     },
     {
       "title": "hearteater",
       "body": "fan music video for six impala's song hearteater",
       "images": [
         "hearteater.mp4"
-      ]
+      ],
+      "download": "",
+      "download_label": ""
     },
     {
       "title": "charcoal drawings",
@@ -117,14 +141,18 @@
         "/uploads/PXL_20260720_103343092.jpg",
         "/uploads/PXL_20260720_1031273532.jpg",
         "/uploads/PXL_20260720_1037144502.jpg"
-      ]
+      ],
+      "download": "",
+      "download_label": ""
     },
     {
       "title": "portrait de transfemme",
       "body": "recreation of portrait de femme by lili elbe, made with transition medical waste",
       "images": [
         "IMG_5201.jpg"
-      ]
+      ],
+      "download": "",
+      "download_label": ""
     },
     {
       "title": "cowtime",
@@ -133,7 +161,9 @@
         "IMG_5198.jpg",
         "IMG_5199.jpg",
         "IMG_5200.jpg"
-      ]
+      ],
+      "download": "",
+      "download_label": ""
     },
     {
       "title": "game edits",
@@ -150,7 +180,9 @@
         "/uploads/l$d.mp4",
         "/uploads/minecraft 3hc fist mc edit_1.mp4",
         "/uploads/uni20232.mp4"
-      ]
+      ],
+      "download": "",
+      "download_label": ""
     },
     {
       "title": "gifcity",
@@ -159,7 +191,9 @@
         "/uploads/1.gif",
         "/uploads/2.gif",
         "/uploads/3.gif"
-      ]
+      ],
+      "download": "",
+      "download_label": ""
     },
     {
       "title": "the mask",
@@ -173,14 +207,18 @@
         "/uploads/victoria.png",
         "/uploads/madison.png",
         "/uploads/back COVER.png"
-      ]
+      ],
+      "download": "",
+      "download_label": ""
     },
     {
       "title": "growth",
       "body": "idk was fun",
       "images": [
         "/uploads/Comp_2.mp4"
-      ]
+      ],
+      "download": "",
+      "download_label": ""
     },
     {
       "title": "out of methods",
@@ -188,42 +226,54 @@
       "images": [
         "/uploads/GvFEZx0XMAAz-5V.jpg",
         "/uploads/crackrockcomp.png"
-      ]
+      ],
+      "download": "",
+      "download_label": ""
     },
     {
       "title": "dirty money",
       "body": "keep it clean",
       "images": [
         "/uploads/dirty money.png"
-      ]
+      ],
+      "download": "",
+      "download_label": ""
     },
     {
       "title": "rei fall",
       "body": "she do be falling",
       "images": [
         "/uploads/rei_fall.mp4"
-      ]
+      ],
+      "download": "",
+      "download_label": ""
     },
     {
       "title": "business card for my sister",
       "body": "womp womp",
       "images": [
         "/uploads/emmamockup2.jpg"
-      ]
+      ],
+      "download": "",
+      "download_label": ""
     },
     {
       "title": "watchful eye",
       "body": "remember when cinema 4d was popular?",
       "images": [
         "/uploads/final version2.png"
-      ]
+      ],
+      "download": "",
+      "download_label": ""
     },
     {
       "title": "my flesh is my design",
       "body": "collab with rottingwife",
       "images": [
         "/uploads/flesh.jpg"
-      ]
+      ],
+      "download": "",
+      "download_label": ""
     },
     {
       "title": "irsc fun",
@@ -232,28 +282,36 @@
         "/uploads/lol.png",
         "/uploads/lol2.png",
         "/uploads/lol3.jpg"
-      ]
+      ],
+      "download": "",
+      "download_label": ""
     },
     {
       "title": "LUCA",
       "body": "for your place of worship",
       "images": [
         "/uploads/LUCA.jpg"
-      ]
+      ],
+      "download": "",
+      "download_label": ""
     },
     {
       "title": "clk gtr ad",
       "body": "made when i was like 17 lol",
       "images": [
         "/uploads/clkgtrad2.png"
-      ]
+      ],
+      "download": "",
+      "download_label": ""
     },
     {
       "title": "a deal with the devil",
       "body": "he always collects",
       "images": [
         "/uploads/KIRKDEADLOL.jpg"
-      ]
+      ],
+      "download": "",
+      "download_label": ""
     },
     {
       "title": "jcards",
@@ -268,7 +326,9 @@
         "/uploads/image-3.jpg",
         "/uploads/image-2.jpg",
         "/uploads/IMG_2083.mp4"
-      ]
+      ],
+      "download": "",
+      "download_label": ""
     }
   ]
 }
