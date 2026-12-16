@@ -512,7 +512,25 @@
       .card-body { padding: 0.6rem 0.6rem 0.8rem; }
       .card-body h2 { font-size: 0.8rem; }
       .card-body p { font-size: 0.68rem; }
-      .lb-strip { display: none; }
+      /* lightbox: thumbnails become a horizontal strip along the bottom */
+      .lb-body { flex-direction: column; }
+      .lb-main { min-height: 0; padding: 0.75rem; }
+      .lb-strip {
+        width: 100%;
+        flex-direction: row;
+        overflow-x: auto;
+        overflow-y: hidden;
+        padding: 0.5rem 0.75rem;
+        border-left: none;
+        border-top: 1px solid var(--purple-dim);
+      }
+      .lb-strip:empty { display: none; }
+      .lb-strip::-webkit-scrollbar { height: 3px; width: auto; }
+      .lb-thumb, .lb-thumb-video {
+        width: 3.5rem;
+        height: 3.5rem;
+        flex-shrink: 0;
+      }
       .prompt-bar { flex-direction: column; gap: 0.3rem; }
     }
   </style>
@@ -731,6 +749,7 @@
     // update strip
     lbStrip.querySelectorAll('.lb-thumb, .lb-thumb-video').forEach((t, i) => {
       t.classList.toggle('active', i === imgIdx);
+      if (i === imgIdx) t.scrollIntoView({ block: 'nearest', inline: 'nearest' });
     });
   }
 
