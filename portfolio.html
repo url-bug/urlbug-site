@@ -407,6 +407,26 @@
 
     .lb-counter::before { content: 'FILE '; }
 
+    .lb-download {
+      display: none;
+      margin-top: 0.6rem;
+      padding: 0.35rem 0.8rem;
+      border: 1px solid var(--purple);
+      color: var(--purple);
+      background: #ffffff;
+      font-family: var(--font);
+      font-size: 0.72rem;
+      letter-spacing: 0.12em;
+      text-decoration: none;
+      transition: box-shadow 0.15s, color 0.15s, border-color 0.15s;
+    }
+    .lb-download::before { content: '↓ '; color: var(--amber); }
+    .lb-download:hover {
+      box-shadow: 2px 2px 0 rgba(85,0,204,0.2);
+      color: var(--amber);
+      border-color: var(--amber);
+    }
+
     /* ── Zoom (desktop) ── */
     .lb-main { overflow: hidden; }
 
@@ -485,6 +505,7 @@
   <div class="lb-info">
     <div class="lb-counter" id="lb-counter"></div>
     <div id="lb-desc"></div>
+    <a class="lb-download" id="lb-download" download></a>
   </div>
 </div>
 
@@ -578,6 +599,7 @@
   const lbVideo  = document.getElementById('lb-video');
   const lbStrip  = document.getElementById('lb-strip');
   const lbDesc   = document.getElementById('lb-desc');
+  const lbDownload = document.getElementById('lb-download');
   const lbCounter= document.getElementById('lb-counter');
   const lbClose  = document.getElementById('lb-close');
   const lbPrev   = document.getElementById('lb-prev');
@@ -591,6 +613,15 @@
 
     lbTitle.textContent = proj.title;
     lbDesc.textContent  = proj.body;
+
+    if (proj.download) {
+      lbDownload.href = proj.download;
+      lbDownload.textContent = (proj.download_label || 'DOWNLOAD').toUpperCase();
+      lbDownload.style.display = 'inline-block';
+    } else {
+      lbDownload.style.display = 'none';
+      lbDownload.removeAttribute('href');
+    }
 
     // build strip
     lbStrip.innerHTML = '';
