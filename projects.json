@@ -157,6 +157,13 @@
         "/uploads/2.gif",
         "/uploads/3.gif"
       ]
+    },
+    {
+      "title": "the mask",
+      "body": "zine for spotting fakers",
+      "images": [
+        "/uploads/impersonators.png"
+      ]
     }
   ]
 }
