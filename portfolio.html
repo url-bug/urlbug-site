@@ -181,6 +181,26 @@
 
     .card:hover .thumb-play-icon { color: var(--purple); }
 
+    .thumb-download {
+      position: absolute;
+      top: 0.5rem;
+      right: 0.5rem;
+      width: 1.9rem;
+      height: 1.9rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: rgba(255,255,255,0.7);
+      border: 1px solid var(--purple);
+      color: var(--purple);
+      opacity: 0.75;
+      pointer-events: none;
+      z-index: 2;
+      transition: opacity 0.15s, color 0.15s, border-color 0.15s;
+    }
+    .thumb-download svg { width: 1.05rem; height: 1.05rem; display: block; }
+    .card:hover .thumb-download { opacity: 1; color: var(--amber); border-color: var(--amber); }
+
     .thumb-overlay {
       position: absolute;
       inset: 0;
@@ -553,6 +573,7 @@
     card.innerHTML = `
       <div class="thumb-wrap">
         ${thumbEl}
+        ${proj.download ? `<div class="thumb-download" title="Downloadable file included" aria-label="Downloadable file included"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="square" aria-hidden="true"><path d="M12 3v12M6 10l6 6 6-6M4 21h16"/></svg></div>` : ''}
         <div class="thumb-overlay">[ OPEN FILE ]</div>
       </div>
       <div class="card-body">
