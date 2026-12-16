@@ -57,6 +57,32 @@
       line-height: 1;
     }
 
+    header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+    }
+
+    .back-btn {
+      font-family: var(--font);
+      font-size: 0.8rem;
+      letter-spacing: 0.12em;
+      color: var(--purple);
+      text-decoration: none;
+      border: 1px solid var(--purple-dim);
+      background: #ffffff;
+      padding: 0.45rem 0.9rem;
+      white-space: nowrap;
+      transition: border-color 0.15s, box-shadow 0.15s, color 0.15s;
+    }
+    .back-btn::before { content: '← '; color: var(--amber); }
+    .back-btn:hover {
+      border-color: var(--purple);
+      box-shadow: 2px 2px 0 rgba(85,0,204,0.2);
+      color: var(--amber);
+    }
+
     .wordmark-text {
       font-family: 'Press Start 2P', monospace;
       font-size: clamp(1.1rem, 2.5vw, 1.6rem);
@@ -493,6 +519,7 @@
   <div class="header-wordmark">
     <span class="wordmark-text">URLbug.ptflo</span><span class="cursor"></span>
   </div>
+  <a class="back-btn" href="https://urlbug.love/">BACK</a>
 </header>
 
 <div class="prompt-bar">
